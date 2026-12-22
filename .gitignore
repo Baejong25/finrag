@@ -1,0 +1,12 @@
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+chroma_db/
+data/collected_cache.json
+.streamlit/secrets.toml
+.claude/settings.local.json
+
+# 저장소에 올리지 않는 문서: 포트폴리오, 대외비 과제 명세서, 채용 공고
+portfolio/
